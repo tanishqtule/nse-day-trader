@@ -1,0 +1,50 @@
+{
+  "capital": 2000,
+  "broker": "dhan",
+  "leverage": 1.0,
+  "risk_per_trade_pct": 1.0,
+  "max_trades_per_day": 2,
+  "daily_loss_limit_pct": 2.0,
+  "max_consecutive_losses": 2,
+  "max_cost_to_risk": 0.25,
+  "slippage_bps": 2.0,
+  "first_entry_time": "09:30",
+  "last_entry_time": "14:30",
+  "square_off_time": "15:00",
+  "universe": "nifty50",
+  "point_in_time_universe": true,
+  "data_source": "upstox",
+  "history_start": "2022-01-01",
+  "mode": "paper",
+  "priority": {
+    "rules": ["first", "in_play", "with_market", "in_play_with_market"],
+    "in_play_top": 10
+  },
+  "armour": {
+    "market_stress_pct": 2.0,
+    "skip_results_days": true,
+    "cooldown_after_loss_min": 30,
+    "weekly_loss_limit_pct": 5.0,
+    "monthly_loss_limit_pct": 10.0,
+    "max_losing_days_in_row": 3,
+    "max_rule_breaks_7d": 1,
+    "max_data_lag_min": 3.0
+  },
+  "realism": {
+    "lucky_days": 3,
+    "late_entry": true,
+    "late_entry_minutes": [1, 2],
+    "late_entry_sample": 300
+  },
+  "forward": {"min_trades": 20, "min_days": 10, "suspend_p": 0.05, "warn_p": 0.20},
+  "readiness": {"min_paper_trades": 30, "min_paper_days": 10, "min_price_checks": 10},
+  "alerts": {
+    "ntfy_topic": "",
+    "ntfy_server": "https://ntfy.sh",
+    "telegram_bot_token": "",
+    "telegram_chat_id": "",
+    "on_signal": true,
+    "on_halt": true,
+    "daily_summary": true
+  }
+}
